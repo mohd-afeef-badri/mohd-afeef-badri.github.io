@@ -13,15 +13,16 @@ author_profile: true
 ### Journals
 
 ------
-1. <span style="color:blue">M.A. Badri, G. Rastiello, E. Foerster,</span> (2026). "PSD: Parallel Finite Element Solver for Continuum Dynamics." *Journal of Open Source Software*, 11(123), 9411.
-1. <span style="color:blue">M.A. Badri, G. Rastiello, E. Foerster,</span> (2021). "Preconditioning strategies for vectorial finite element linear systems arising from phase-field models for fracture mechanics." *Computer Methods in Applied Mechanics and Engineering*, 373, 113472.
-1. <span style="color:blue">P. Jolivet, M. A. Badri, Y. Favennec,</span> (2021). "Deterministic radiative transfer equation solver on unstructured tetrahedral meshes: Efficient assembly and preconditioning." *Journal of Computational Physics*, 437, 110313.
-1. <span style="color:blue">M. A. Badri,  P. Jolivet, Y. Favennec, B. Rousseau,</span> (2020). "Conductive-radiative heat transfer within SiC-based cellular ceramics at high-temperatures: A discrete-scale finite element analysis." *Finite Elements in Analysis and Design*, 178, 103410.
-2. <span style="color:blue">M. A. Badri,  P. Jolivet, B. Rousseau, Y. Favennec,</span> (2019). "Preconditioned Krylov subspace methods for solving radiative transfer problems with scattering and reflection." *Computers & Mathematics with Applications*, 77(6), 1453-1465.
-3. <span style="color:blue">Y. Favennec, T. Mathew, M. A. Badri, P.Jolivet, B. Rousseau, D. Lemonnier,  P. J. Coelho,</span> (2019). "Ad hoc angular discretization of the radiative transfer equation." *Journal of Quantitative Spectroscopy and Radiative Transfer*, 225, 301-318.
-4. <span style="color:blue">M. A. Badri,  P. Jolivet, B. Rousseau, Y. Favennec,</span> (2018). "High performance computation of radiative transfer equation using the finite element method." *Journal of Computational Physics*, 360, 74-92.
-5. <span style="color:blue">M. A. Badri,  P. Jolivet, B. Rousseau, S. Le Corre, H. Digonnet, Y. Favennec,</span>  (2018). "Vectorial finite elements for solving the radiative transfer equation." *Journal of Quantitative Spectroscopy and Radiative Transfer*, 212, 59-74.
-6. <span style="color:blue">D. Le Hardy, M. A. Badri, B. Rousseau, S. Chupin, D. Rochais, Y. Favennec,</span> (2017). "3D numerical modelling of the propagation of radiative intensity through a X-ray tomographied ligament." *Journal of Quantitative Spectroscopy and Radiative Transfer*, 194, 86-97.
+1. <span style="color:blue">M.A. Badri, C. Bourcier, N. Crouzet, N. Ghodbane, A. Ribes-Cortes, A. Geay, J.P. Argaud, E. Eric</span> (2026). "SALOME: Bridging CAD, Meshing, and Visualization in Numerical Simulations." *Journal of Open Source Software*, 11(123), 9411.
+2. <span style="color:blue">M.A. Badri, G. Rastiello, E. Foerster,</span> (2026). "PSD: Parallel Finite Element Solver for Continuum Dynamics." *Journal of Open Source Software*, 11(123), 9411.
+3. <span style="color:blue">M.A. Badri, G. Rastiello, E. Foerster,</span> (2021). "Preconditioning strategies for vectorial finite element linear systems arising from phase-field models for fracture mechanics." *Computer Methods in Applied Mechanics and Engineering*, 373, 113472.
+4. <span style="color:blue">P. Jolivet, M. A. Badri, Y. Favennec,</span> (2021). "Deterministic radiative transfer equation solver on unstructured tetrahedral meshes: Efficient assembly and preconditioning." *Journal of Computational Physics*, 437, 110313.
+5. <span style="color:blue">M. A. Badri,  P. Jolivet, Y. Favennec, B. Rousseau,</span> (2020). "Conductive-radiative heat transfer within SiC-based cellular ceramics at high-temperatures: A discrete-scale finite element analysis." *Finite Elements in Analysis and Design*, 178, 103410.
+6. <span style="color:blue">M. A. Badri,  P. Jolivet, B. Rousseau, Y. Favennec,</span> (2019). "Preconditioned Krylov subspace methods for solving radiative transfer problems with scattering and reflection." *Computers & Mathematics with Applications*, 77(6), 1453-1465.
+7. <span style="color:blue">Y. Favennec, T. Mathew, M. A. Badri, P.Jolivet, B. Rousseau, D. Lemonnier,  P. J. Coelho,</span> (2019). "Ad hoc angular discretization of the radiative transfer equation." *Journal of Quantitative Spectroscopy and Radiative Transfer*, 225, 301-318.
+8. <span style="color:blue">M. A. Badri,  P. Jolivet, B. Rousseau, Y. Favennec,</span> (2018). "High performance computation of radiative transfer equation using the finite element method." *Journal of Computational Physics*, 360, 74-92.
+9. <span style="color:blue">M. A. Badri,  P. Jolivet, B. Rousseau, S. Le Corre, H. Digonnet, Y. Favennec,</span>  (2018). "Vectorial finite elements for solving the radiative transfer equation." *Journal of Quantitative Spectroscopy and Radiative Transfer*, 212, 59-74.
+10. <span style="color:blue">D. Le Hardy, M. A. Badri, B. Rousseau, S. Chupin, D. Rochais, Y. Favennec,</span> (2017). "3D numerical modelling of the propagation of radiative intensity through a X-ray tomographied ligament." *Journal of Quantitative Spectroscopy and Radiative Transfer*, 194, 86-97.
 
 ### Thesis
 
